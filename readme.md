@@ -1,8 +1,8 @@
-# 🌐 HTML Theoretical Questions
+#  HTML Theoretical Questions
 
 ---
 
-# 📘 Q0. What is HTML and what is the difference between HTML and HTML5?
+#  Q0. What is HTML and what is the difference between HTML and HTML5?
 
 HTML (**HyperText Markup Language**) is the standard language used to create and structure web pages. It tells the browser how content like text, images, links, and videos should be displayed.
 
@@ -10,7 +10,7 @@ It acts like the skeleton of a website.
 
 ---
 
-## 🔍 Difference between HTML and HTML5
+##  Difference between HTML and HTML5
 
 | Feature | HTML (Older Version) | HTML5 (Latest Version) |
 |----------|----------------------|-------------------------|
@@ -21,7 +21,7 @@ It acts like the skeleton of a website.
 
 ---
 
-## 💻 Example (HTML5 Multimedia)
+##  Example (HTML5 Multimedia)
 
 ```html
 <video controls>
@@ -35,9 +35,9 @@ It acts like the skeleton of a website.
 
 ---
 
-# 📘 Q1. What are Semantic HTML Tags? Why are they Important?
+#  Q1. What are Semantic HTML Tags? Why are they Important?
 
-## 📖 Definition
+##  Definition
 
 Semantic HTML tags are tags that clearly describe their meaning to both the browser and developer.
 
@@ -45,7 +45,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## ✅ Examples
+##  Examples
 
 ```html
 <header>
@@ -57,7 +57,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## ⭐ Importance
+##  Importance
 
 - Improves SEO
 - Improves accessibility
@@ -66,7 +66,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <header>
@@ -87,7 +87,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-# 📘 Q2. Difference between `<div>` and `<span>` Tags
+#  Q2. Difference between `<div>` and `<span>` Tags
 
 | `<div>` | `<span>` |
 |----------|-----------|
@@ -97,7 +97,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <div style="background-color: lightblue;">
@@ -111,9 +111,9 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-# 📘 Q3. Block-level vs Inline Elements
+#  Q3. Block-level vs Inline Elements
 
-## 🔹 Block-level Elements
+##  Block-level Elements
 
 - Start on a new line
 - Take full width
@@ -123,7 +123,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## 🔹 Inline Elements
+##  Inline Elements
 
 - Do not start on new line
 - Take only necessary space
@@ -133,7 +133,7 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <div>This is block</div>
@@ -145,9 +145,9 @@ Instead of generic tags like `<div>`, semantic tags clearly define purpose.
 
 ---
 
-# 📘 Q4. Purpose of DOCTYPE Declaration
+#  Q4. Purpose of DOCTYPE Declaration
 
-## 📖 Explanation
+##  Explanation
 
 `<!DOCTYPE html>` tells the browser that the document is written in HTML5.
 
@@ -158,7 +158,7 @@ It ensures:
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <!DOCTYPE html>
@@ -176,7 +176,7 @@ It ensures:
 
 ---
 
-# 📘 Q5. Difference between `id` and `class`
+#  Q5. Difference between `id` and `class`
 
 | `id` | `class` |
 |------|----------|
@@ -185,7 +185,7 @@ It ensures:
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <div id="header">This is unique header</div>
@@ -196,15 +196,15 @@ It ensures:
 
 ---
 
-# 📘 Q6. How do you Create a Form?
+#  Q6. How do you Create a Form?
 
-## 📖 HTML Form
+##  HTML Form
 
 A form is used to collect user input.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <form>
@@ -225,7 +225,7 @@ A form is used to collect user input.
 
 ---
 
-## ✅ Common Input Types
+##  Common Input Types
 
 - text
 - email
@@ -237,15 +237,15 @@ A form is used to collect user input.
 
 ---
 
-# 📘 Q7. What are Meta Tags?
+#  Q7. What are Meta Tags?
 
-## 📖 Explanation
+##  Explanation
 
 Meta tags provide information about the webpage to browsers and search engines.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <meta charset="UTF-8">
@@ -257,7 +257,7 @@ Meta tags provide information about the webpage to browsers and search engines.
 
 ---
 
-## ✅ Uses
+##  Uses
 
 - SEO optimization
 - Responsive design
@@ -265,9 +265,9 @@ Meta tags provide information about the webpage to browsers and search engines.
 
 ---
 
-# 📘 Q8. Purpose of `alt` Attribute in Image Tag
+#  Q8. Purpose of `alt` Attribute in Image Tag
 
-## 📖 Explanation
+##  Explanation
 
 The `alt` attribute provides alternative text if image fails to load.
 
@@ -278,7 +278,7 @@ It is important for:
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <img src="profile.jpg" alt="Profile picture of user">
@@ -286,15 +286,15 @@ It is important for:
 
 ---
 
-# 📘 Q9. How to Make an Image Clickable?
+#  Q9. How to Make an Image Clickable?
 
-## 📖 Explanation
+##  Explanation
 
 Wrap image inside anchor `<a>` tag.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <a href="https://google.com">
@@ -304,7 +304,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q10. JPG vs PNG vs SVG vs WebP
+#  Q10. JPG vs PNG vs SVG vs WebP
 
 | Format | Description |
 |---------|-------------|
@@ -315,9 +315,9 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q11. Semantic HTML5 Tags
+#  Q11. Semantic HTML5 Tags
 
-## ✅ Common Tags
+##  Common Tags
 
 - `<header>`
 - `<footer>`
@@ -326,7 +326,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <header>Header Section</header>
@@ -340,7 +340,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q12. Script vs Async vs Defer
+#  Q12. Script vs Async vs Defer
 
 | Type | Description |
 |------|-------------|
@@ -350,7 +350,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <script src="app.js"></script>
@@ -362,9 +362,9 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q13. Embed Audio and Video in HTML5
+#  Q13. Embed Audio and Video in HTML5
 
-## 💻 Example
+##  Example
 
 ```html
 <audio controls>
@@ -378,7 +378,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q14. Relative vs Absolute Paths
+#  Q14. Relative vs Absolute Paths
 
 | Relative Path | Absolute Path |
 |---------------|---------------|
@@ -387,7 +387,7 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <!-- Relative -->
@@ -399,15 +399,15 @@ Wrap image inside anchor `<a>` tag.
 
 ---
 
-# 📘 Q15. Data Attributes (`data-*`)
+#  Q15. Data Attributes (`data-*`)
 
-## 📖 Explanation
+##  Explanation
 
 Used to store custom data in HTML elements.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <div data-user="101" data-role="admin"></div>
@@ -415,21 +415,21 @@ Used to store custom data in HTML elements.
 
 ---
 
-## ✅ Usage
+##  Usage
 
 Accessed in JavaScript for dynamic features.
 
 ---
 
-# 📘 Q16. Viewport Meta Tag
+#  Q16. Viewport Meta Tag
 
-## 📖 Explanation
+##  Explanation
 
 Makes websites responsive on mobile devices.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -437,9 +437,9 @@ Makes websites responsive on mobile devices.
 
 ---
 
-# 📘 Q17. Improve SEO Using HTML
+#  Q17. Improve SEO Using HTML
 
-## ✅ Methods
+##  Methods
 
 - Use semantic tags
 - Use proper headings
@@ -448,7 +448,7 @@ Makes websites responsive on mobile devices.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <h1>Main Title</h1>
@@ -460,15 +460,15 @@ Makes websites responsive on mobile devices.
 
 ---
 
-# 📘 Q18. Accessibility Best Practices
+#  Q18. Accessibility Best Practices
 
-## 📖 Explanation
+##  Explanation
 
 Making websites usable for all users including disabled users.
 
 ---
 
-## ✅ Best Practices
+##  Best Practices
 
 - Use alt text
 - Use labels in forms
@@ -477,7 +477,7 @@ Making websites usable for all users including disabled users.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <label for="name">Name:</label>
@@ -487,7 +487,7 @@ Making websites usable for all users including disabled users.
 
 ---
 
-# 📘 Q19. Strong vs b and em vs i
+#  Q19. Strong vs b and em vs i
 
 | Tag | Purpose |
 |------|----------|
@@ -498,7 +498,7 @@ Making websites usable for all users including disabled users.
 
 ---
 
-## 💻 Example
+##  Example
 
 ```html
 <strong>Important Text</strong>
@@ -510,17 +510,5 @@ Making websites usable for all users including disabled users.
 <i>Italic Text</i>
 ```
 
----
 
-# 🚀 Conclusion
-
-HTML is the foundation of web development and HTML5 introduced powerful modern features like semantic tags, multimedia support, and responsive design capabilities.
-
-Using semantic HTML improves:
-- SEO
-- Accessibility
-- Code readability
-- Website structure
-
----
 
